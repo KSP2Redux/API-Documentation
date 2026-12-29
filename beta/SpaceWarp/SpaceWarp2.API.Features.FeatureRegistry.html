@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+  <head>
+    <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>Class FeatureRegistry | KSP2Redux API (Beta) </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="Class FeatureRegistry | KSP2Redux API (Beta) ">
+    
+    <meta name="description" content="Every feature the installed mods declare, and the rules that turn a requested set into an enabled one.">
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+
+              <a class="navbar-brand" href="../index.html">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="SpaceWarp2.API.Features.FeatureRegistry">
+
+
+
+  <h1 id="SpaceWarp2_API_Features_FeatureRegistry" data-uid="SpaceWarp2.API.Features.FeatureRegistry" class="text-break">Class FeatureRegistry</h1>
+  <div class="markdown level0 summary"><p>Every feature the installed mods declare, and the rules that turn a requested set into an enabled one.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">object</span></div>
+    <div class="level1"><span class="xref">FeatureRegistry</span></div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="SpaceWarp2.html">SpaceWarp2</a>.<a class="xref" href="SpaceWarp2.API.html">API</a>.<a class="xref" href="SpaceWarp2.API.Features.html">Features</a></h6>
+  <h6><strong>Assembly</strong>: Ksp2Redux.dll</h6>
+  <h5 id="SpaceWarp2_API_Features_FeatureRegistry_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class FeatureRegistry</code></pre>
+  </div>
+  <h5 id="SpaceWarp2_API_Features_FeatureRegistry_remarks"><strong>Remarks</strong></h5>
+  <div class="markdown level0 remarks"><p>Each mod gets a default feature, <code>ModId:ModId</code>, which requires the default features of its dependencies and
+conflicts with those of its conflicts. Every other feature of a mod requires that mod's default feature. A
+feature may provide others, standing in for them in requirements. Ids match case-insensitively and resolve to
+the casing they were declared with.</p>
+</div>
+  <h3 id="constructors">Constructors
+</h3>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry__ctor_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.#ctor*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry__ctor" data-uid="SpaceWarp2.API.Features.FeatureRegistry.#ctor">FeatureRegistry()</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FeatureRegistry()</code></pre>
+  </div>
+  <h3 id="fields">Fields
+</h3>
+
+
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_SEPARATOR" data-uid="SpaceWarp2.API.Features.FeatureRegistry.SEPARATOR">SEPARATOR</h4>
+  <div class="markdown level1 summary"><p>The character between the mod id and the feature id.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const char SEPARATOR = &#39;:&#39;</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">char</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+</h3>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_All_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.All*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_All" data-uid="SpaceWarp2.API.Features.FeatureRegistry.All">All</h4>
+  <div class="markdown level1 summary"><p>Gets every declared feature.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IEnumerable&lt;FeatureDefinition&gt; All { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">IEnumerable</span>&lt;<a class="xref" href="SpaceWarp2.API.Features.FeatureDefinition.html">FeatureDefinition</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_Instance_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Instance*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_Instance" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Instance">Instance</h4>
+  <div class="markdown level1 summary"><p>Gets the one registry every feature is declared in: the loaded mods' swinfo features, then those Lua and C#
+declare. It is replaced only when a play session starts, so a reference to it never goes stale.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static FeatureRegistry Instance { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="SpaceWarp2.API.Features.FeatureRegistry.html">FeatureRegistry</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+</h3>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_AddMod_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.AddMod*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_AddMod_SpaceWarp2_API_Mods_JSON_ModInfo_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.AddMod(SpaceWarp2.API.Mods.JSON.ModInfo)">AddMod(ModInfo)</h4>
+  <div class="markdown level1 summary"><p>Declares a mod's default feature and the features in its mod info.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddMod(ModInfo info)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="SpaceWarp2.API.Mods.JSON.ModInfo.html">ModInfo</a></td>
+        <td><span class="parametername">info</span></td>
+        <td><p>The mod info.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_DefaultFor_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.DefaultFor*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_DefaultFor_System_String_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.DefaultFor(System.String)">DefaultFor(string)</h4>
+  <div class="markdown level1 summary"><p>Gets the id of a mod's default feature.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string DefaultFor(string modId)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">modId</span></td>
+        <td><p>The mod id.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><p>The default feature id, <code>ModId:ModId</code>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_Define_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Define*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_Define_System_String_System_String_System_Collections_Generic_IEnumerable_System_String__System_Collections_Generic_IEnumerable_System_String__System_Collections_Generic_IEnumerable_System_String__System_Boolean_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Define(System.String,System.String,System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.String},System.Boolean)">Define(string, string, IEnumerable&lt;string&gt;?, IEnumerable&lt;string&gt;?, IEnumerable&lt;string&gt;?, bool)</h4>
+  <div class="markdown level1 summary"><p>Declares one feature of a mod outside its mod info.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FeatureDefinition Define(string modId, string featureId, IEnumerable&lt;string&gt;? requires = null, IEnumerable&lt;string&gt;? conflicts = null, IEnumerable&lt;string&gt;? provides = null, bool isRecommended = false)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">modId</span></td>
+        <td><p>The declaring mod.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">featureId</span></td>
+        <td><p>The feature id, bare or qualified with the declaring mod.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">IEnumerable</span>&lt;<span class="xref">string</span>&gt;</td>
+        <td><span class="parametername">requires</span></td>
+        <td><p>The required feature ids, bare ones relative to the declaring mod.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">IEnumerable</span>&lt;<span class="xref">string</span>&gt;</td>
+        <td><span class="parametername">conflicts</span></td>
+        <td><p>The conflicting feature ids, bare ones relative to the declaring mod.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">IEnumerable</span>&lt;<span class="xref">string</span>&gt;</td>
+        <td><span class="parametername">provides</span></td>
+        <td><p>The provided feature ids, bare ones relative to the declaring mod.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">bool</span></td>
+        <td><span class="parametername">isRecommended</span></td>
+        <td><p>Whether the mod recommends the feature.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="SpaceWarp2.API.Features.FeatureDefinition.html">FeatureDefinition</a></td>
+        <td><p>The declared feature.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="SpaceWarp2_API_Features_FeatureRegistry_Define_System_String_System_String_System_Collections_Generic_IEnumerable_System_String__System_Collections_Generic_IEnumerable_System_String__System_Collections_Generic_IEnumerable_System_String__System_Boolean__remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>Declaring an id that already exists adds its requirements, conflicts and provided features to the earlier
+declaration's, which is how a mod states its default feature's relations beyond its swinfo dependencies and
+conflicts. A feature either declaration recommends stays recommended. A mod declares only its own features,
+but may provide any mod's.</p>
+</div>
+  <h5 class="exceptions">Exceptions</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Condition</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">ArgumentException</span></td>
+        <td><p>Thrown when the id names another mod, or the feature provides itself.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_IsSatisfiable_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.IsSatisfiable*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_IsSatisfiable_System_String_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.IsSatisfiable(System.String)">IsSatisfiable(string)</h4>
+  <div class="markdown level1 summary"><p>Checks whether a feature and everything it requires, transitively, is declared.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsSatisfiable(string featureId)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">featureId</span></td>
+        <td><p>The qualified feature id.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">bool</span></td>
+        <td><p>True if the feature can be turned on, false otherwise.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="SpaceWarp2_API_Features_FeatureRegistry_IsSatisfiable_System_String__remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>An unsatisfiable feature is hidden from players, for example one whose mod depends on a mod that is not
+installed.</p>
+</div>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_NamespaceOf_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.NamespaceOf*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_NamespaceOf_System_String_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.NamespaceOf(System.String)">NamespaceOf(string)</h4>
+  <div class="markdown level1 summary"><p>Gets the namespace of a qualified feature id, the part before the separator.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string NamespaceOf(string featureId)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">featureId</span></td>
+        <td><p>The qualified feature id.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><p>The namespace, or the whole id when it has no separator.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_ProvidersOf_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.ProvidersOf*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_ProvidersOf_System_String_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.ProvidersOf(System.String)">ProvidersOf(string)</h4>
+  <div class="markdown level1 summary"><p>Lists the features that can meet a requirement on a feature id: every feature that provides it, and the
+feature itself when one is declared under that id.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;string&gt; ProvidersOf(string featureId)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">featureId</span></td>
+        <td><p>The qualified feature id, in any casing.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">List</span>&lt;<span class="xref">string</span>&gt;</td>
+        <td><p>The providers' ids, sorted.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="SpaceWarp2_API_Features_FeatureRegistry_ProvidersOf_System_String__remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>A virtual id, one nothing declares, has only its stand-ins. More than one provider means a set needs a
+choice between them, since they all conflict with each other.</p>
+</div>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_Qualify_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Qualify*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_Qualify_System_String_System_String_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Qualify(System.String,System.String)">Qualify(string, string)</h4>
+  <div class="markdown level1 summary"><p>Qualifies a feature id with a mod id unless it already names a mod.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string Qualify(string modId, string featureId)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">modId</span></td>
+        <td><p>The mod the id is relative to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">featureId</span></td>
+        <td><p>A bare or already qualified feature id.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><p>The qualified feature id.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_Resolve_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Resolve*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_Resolve_System_Collections_Generic_IEnumerable_System_String__" data-uid="SpaceWarp2.API.Features.FeatureRegistry.Resolve(System.Collections.Generic.IEnumerable{System.String})">Resolve(IEnumerable&lt;string&gt;)</h4>
+  <div class="markdown level1 summary"><p>Turns a requested set of features into the set that ends up on.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FeatureResolution Resolve(IEnumerable&lt;string&gt; requested)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">IEnumerable</span>&lt;<span class="xref">string</span>&gt;</td>
+        <td><span class="parametername">requested</span></td>
+        <td><p>The requested qualified feature ids.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="SpaceWarp2.API.Features.FeatureResolution.html">FeatureResolution</a></td>
+        <td><p>The enabled closure, the unmet ids, and the conflicts between enabled features.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="SpaceWarp2_API_Features_FeatureRegistry_Resolve_System_Collections_Generic_IEnumerable_System_String___remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>A requirement on an id something provides is met by any provider in the set, and a stand-in meets it without
+turning a real feature under that id on. With no provider in the set, the one installed provider that can
+be turned on is chosen, the real feature counting as one. A requested real feature is on whatever stands in
+for it. A provided virtual id is on whenever one of its providers is.</p>
+</div>
+
+
+  <a id="SpaceWarp2_API_Features_FeatureRegistry_TryGet_" data-uid="SpaceWarp2.API.Features.FeatureRegistry.TryGet*"></a>
+  <h4 id="SpaceWarp2_API_Features_FeatureRegistry_TryGet_System_String_SpaceWarp2_API_Features_FeatureDefinition__" data-uid="SpaceWarp2.API.Features.FeatureRegistry.TryGet(System.String,SpaceWarp2.API.Features.FeatureDefinition@)">TryGet(string, out FeatureDefinition)</h4>
+  <div class="markdown level1 summary"><p>Looks a feature up by id.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TryGet(string featureId, out FeatureDefinition definition)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">string</span></td>
+        <td><span class="parametername">featureId</span></td>
+        <td><p>The qualified feature id, in any casing.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="SpaceWarp2.API.Features.FeatureDefinition.html">FeatureDefinition</a></td>
+        <td><span class="parametername">definition</span></td>
+        <td><p>The feature, when found.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">bool</span></td>
+        <td><p>True if the feature is declared, false otherwise.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+</article>
+          </div>
+
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In this article</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to top</a>
+            </span>
+      Built from prerelease
+      
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>
